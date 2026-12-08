@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import {
   Activity, Apple, ArrowDownRight, ArrowRight, Bell, BookHeart, CalendarDays,
-  Check, ChevronDown, CircleHelp, Flower2, Heart, Home, Leaf, Menu, Moon,
-  Plus, Settings, Sparkles, Sun, Target, Waves, X,
+  Check, Flower2, Heart, Home, Leaf, Menu, Moon, Settings, Sparkles, Sun, Waves, X,
 } from 'lucide-react'
 
 type Section = 'Overview' | 'My cycle' | 'Mind & mood' | 'Self-care' | 'Health' | 'My planner' | 'Journal'
